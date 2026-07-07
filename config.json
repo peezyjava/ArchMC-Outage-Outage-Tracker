@@ -1,0 +1,8 @@
+{
+  "serverAddress": "arch.mc",
+  "serverPort": 25565,
+  "pollIntervalSeconds": 30,
+  "failureThresholdPings": 2,
+  "timeoutSeconds": 10,
+  "webPort": 8080
+}
